@@ -540,8 +540,8 @@ img { max-width: 100%; height: auto; display: block; }
 }
 
 .gallery-strip {
-    display: grid !important;
-    grid-template-columns: repeat(6, 1fr) !important;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
     gap: 14px;
 }
 
@@ -896,6 +896,14 @@ img { max-width: 100%; height: auto; display: block; }
     margin-top: 8px;
 }
 
+.smks-cta-group {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 16px;
+    margin-top: 40px;
+}
+
 /* ===========================================
    PPDB SECTION
    =========================================== */
@@ -1212,6 +1220,8 @@ img { max-width: 100%; height: auto; display: block; }
     .requirements-grid { grid-template-columns: 1fr; }
     .gallery-strip { grid-template-columns: 1fr 1fr; }
     .smk-activity-strip { grid-template-columns: 1fr 1fr; }
+    .smks-cta-group { flex-direction: column; }
+    .smks-cta-group a { width: 100%; text-align: center; }
     .smp-photos-grid { grid-template-columns: 1fr; }
     .smp-photo-item img { height: 180px; }
     .logo-sub { display: none; }
